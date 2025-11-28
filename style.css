@@ -1,0 +1,409 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+@font-face {
+  font-family: "satoshi";
+  src: url("./assets/satoshi/Satoshi-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "satoshi";
+  src: url("./assets/satoshi/Satoshi-Black.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+body{
+    font-family: "satoshi", "sans-serif";
+}
+.container {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.header-top{    
+    background-color: #000000;
+    color: white;
+    padding: 10px 0px;
+}
+.top-content{
+    display: flex;
+    justify-content: space-between;    
+    font-size: 14px;
+    
+    
+}
+.top-text{
+    text-align: center;
+    width: 50%; 
+    margin: 0 auto;
+    font-size: 14px;
+}
+.top-text a{
+    color: white;
+}
+.nav{
+    border-bottom: 2px solid #e5e7eb;
+    height: 90px;
+    padding: 20px;
+    top: 0;
+    position: sticky;
+    background-color: white;
+}
+.menu{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 70px;
+    
+    
+}
+.nav-menu ul{
+    display: flex;
+    list-style: none;
+    gap: 20px; 
+}
+.nav-menu ul a{
+    font-weight: 400;
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
+}
+.shoplogo{
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 40px;
+    
+}
+.shoplogo a{
+    text-decoration: none;
+    color: black;
+}
+.search{
+    background-color: #F0F0F0;
+    padding: 12px 16px;
+    border-radius: 62px;
+    flex-grow: 1;    
+    display: flex;
+    gap: 10px;
+    
+}
+#search-bar{
+    border: none;
+    background-color: transparent;
+    
+}
+.nav-icon{
+    display: flex;
+    gap: 20px;
+        align-items: center;
+}
+/* .banner-ctn{    
+    width: 443px;
+} */
+
+.banner {
+    max-width: 500px;
+}
+.banner-ctn h1{
+    font-size: 50px;
+}
+.banner-des{
+    font-family: "satoshi";
+    font-size: 16px;
+    color: #00000099;
+    width: 545px;
+    line-height: 22px;
+    padding-top: 10px;  
+    margin-bottom: 20px; 
+}
+.hero{
+    background-image: url(./images/Rectangle.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    min-height: 663px;
+        max-width: 1920px;
+    margin: 0 auto;    
+}
+.submit{
+    background-color: transparent;
+    border: none;
+}
+.shop-now{
+    background-color: #000000;
+    color: white;
+    border-radius: 62px;
+    display: inline-block;
+    padding: 16px 54px;
+    border: none;
+}
+.brand{
+    background-color:#000000 ;
+    width: 1,440px;
+    height: 100px;
+    
+}
+.main-brand{
+    display: flex;
+    justify-content: space-between;
+    padding: 35px 0px;
+
+}
+.new-arrivals {
+    margin: 50px 0px;
+}
+.arrivals{
+    text-align: center;
+    margin-bottom: 50px;
+    font-weight: 900;
+}
+.flex{
+    display: flex;
+    gap: 5px;
+    margin-bottom: 8px;
+}
+.card-main{
+    padding: 16px 8px;
+    display: flex;
+    gap: 20px;
+}
+#radius{
+    border-radius: 20px;
+}
+.c-title{
+    margin-bottom: 8px;
+}
+.rate span{
+    margin-left: 10px;
+    font-size: 14px;
+    color: #000000;
+}
+.price span{
+    font-weight: 700;
+}
+.view{
+    text-align: center;
+}
+.view button{
+    background-color: transparent;
+    border: 1px solid #0000001A;
+    padding: 16px 54px;
+    border-radius: 62px;
+    margin-top: 30px;
+}
+.browse-main{
+    background-color: #F0F0F0;
+    height: 842px;
+    border-radius: 40px;
+    margin-top: 50px   
+}
+.center-align{
+    padding: 30px;
+}
+.browse-heading{
+    text-align: center;
+    padding: 22px 8px;
+    font-size: 24px;
+}
+.browse-heading h1{
+    margin-top: 10px;
+}
+.browse-img1{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 16px 8px;
+}
+.causal{
+    background-image: url(./images/image\ 11.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 289px;
+    width: 407px;
+    border-radius: 20px;
+    padding: 30px 24px;
+    font-size: 26px;
+
+}
+.formal{
+    background-image: url(./images/image\ 13.png);
+    height: 289px;
+    width: 684px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    padding: 30px 24px;
+    font-size: 26px;
+}
+.browse-img2{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 16px 8px;
+}
+.browse{
+    margin: 50px 0px;
+    padding-bottom: 30px;
+}
+.party{
+    background-image: url(./images/image\ 12.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 289px;
+    width: 684px;
+    border-radius: 20px;
+    padding: 30px 24px;
+    font-size: 26px;
+}
+.gym{
+    background-image: url(./images/image\ 14.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 289px;
+    width: 407px;
+    border-radius: 20px;
+    padding: 30px 24px;
+    font-size: 26px;
+}
+.main-review{
+    margin-top: 50px;
+}
+.customer{
+    display: flex;
+    justify-content: space-between;
+}
+.customer h1{
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 100%;
+}
+.arrow{
+    display: flex;
+    gap: 10px;
+}
+.main-customer{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+.review{
+    padding: 28px 32px;
+    border: 1px solid #0000001A;
+    max-width: 400px;
+    border-radius: 20px;
+
+}
+.c-name{
+    display: flex;
+    font-size: 20px;
+    align-items: center;
+    margin: 10px;
+}
+.footer-top{
+    background-color: #000000;
+    padding: 36px 64px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     margin-top: 70px;
+}
+.h-head{
+    height: 91px;
+    width: 40%;
+}
+.h-head h1{
+    color: white;
+}
+.email-btn{
+    align-items: center;
+    width: 31%;
+    
+}
+.Subscribe-btn{
+    background-color: #FFFFFF;
+    padding: 12px 16px;
+    border-radius: 62px;
+    text-align: center;
+    color: #000000;
+    
+}
+.Subscribe-btn button{
+    background-color: transparent;
+    border: none;
+}
+.enter{
+    padding: 12px 16px;
+    background-color: #FFFFFF;
+    display: flex;
+    border-radius: 62px;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+.enter input{
+    border: none;
+}
+.footer{
+    background-color: #F0F0F0;
+    padding: 40px;
+}
+.footer-logo p{
+    color: #00000099;
+    font-size: 14px;
+    line-height: 22px;
+    margin-top: 20px;
+}
+.footer-logo{
+    
+    height: 114px;
+    width: 248px;
+    
+}
+.footer-ctn{
+    display: flex;
+    height: 260px;
+    justify-content: space-between;
+}
+.social{
+    display: flex;
+    gap: 10px;
+    margin-top: 30px;
+}
+.Company{
+    align-items: center;
+}
+.Company ul li{
+    list-style: none;
+    font-size: 16px;
+    margin: 20px;
+    color: #00000099;
+    align-items: center;
+}
+.Company h4{
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 18px;
+    letter-spacing: 3px;
+    margin-bottom: 24px;
+}
+.f-second{
+    border-top: 1px solid #0000001A;
+}
+.sub-sec{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
